@@ -29,6 +29,8 @@ python cdc_check.py  # standalone replay check
 ## Sample output
 
 ```
+Synced 50 changes      (first sync)
+Synced 0 changes       (rerun, checkpoint prevents duplicates)
 users: source=40, parquet=40
 orders: source=208, parquet=208
 Changes applied: insert=14, update=20, delete=16
@@ -36,3 +38,5 @@ PASS
 
 4 passed
 ```
+
+Last verified: 2026-12-25 (full pipeline run and pytest).
